@@ -52,10 +52,15 @@ Ao iniciar a aplicação, o menu principal será exibido:
       SISTEMA DE CONTROLE DE ESTOQUE
 ----------------------------------------
 [1] Cadastrar produto
+
 [2] Listar produtos
+
 [3] Atualizar estoque
+
 [4] Buscar produto
+
 [5] Resumo do estoque
+
 [6] Sair
 
 1️⃣ Cadastrar produto
@@ -113,12 +118,16 @@ Valor total estimado: R$ 3.274,70
 
 📁 Estrutura
 controle-estoque/
+
 │
+
 ├── estoque.py        # Código principal da aplicação
+
 └── README.md         # Documentação
 
 
 🧑‍💻 Autor
 
 Pedro Caiado
+
 💼 https://www.linkedin.com/in/pedro-caiado
