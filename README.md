@@ -1,66 +1,122 @@
 # controle-estoque
-📦 Sistema de Controle de Estoque em Python
+📦 Sistema de Controle de Estoque (Terminal)
 
-Este projeto foi desenvolvido como parte dos estudos do Curso em Vídeo – Python (Mundo 2), com foco no domínio de estruturas de dados e lógica de programação.
-O objetivo do sistema é permitir o gerenciamento simples de um estoque diretamente pelo terminal.
+Aplicação de terminal desenvolvida em Python para gerenciamento básico de estoque.
+Permite cadastrar, listar, buscar e atualizar produtos de forma rápida e simples, sem necessidade de interface gráfica.
 
-🚀 Funcionalidades
+🧩 Funcionalidades
 
-Cadastrar produtos
+Cadastro de novos produtos
 
-Listar produtos em formato tabular
+Listagem completa em formato tabular
 
-Atualizar estoque (entrada ou saída)
+Busca por nome ou código
 
-Buscar produtos por nome ou código
+Atualização de estoque (entrada ou saída)
 
-Exibir resumo do estoque, incluindo:
+Categorias pré-definidas
+
+Resumo geral do estoque:
 
 Quantidade total de itens
 
 Valor total estimado
 
-Categorias pré-definidas utilizando tuplas
+📋 Requisitos
 
-Armazenamento interno com listas de dicionários
+Python 3.8+
 
-🛠️ Tecnologias utilizadas
+Não há dependências externas
 
-Python 3
+🚀 Instalação
 
-Estruturas de dados:
+Clone o repositório:
 
-Listas
+git clone https://github.com/PedroCaiado/controle-estoque
 
-Tuplas
 
-Dicionários
+Acesse o diretório:
 
-Laços de repetição e loops aninhados
+cd controle-estoque
 
-Validação de entrada do usuário
 
-🧠 O que foi aprendido neste projeto
+Execute o programa:
 
-Durante o desenvolvimento deste sistema foram praticados:
+python estoque.py
 
-Estruturação de sistemas interativos com menus e loops contínuos
+▶️ Como usar
 
-Manipulação de dados usando listas com dicionários
+Ao iniciar a aplicação, o menu principal será exibido:
 
-Organização lógica do código
+----------------------------------------
+      SISTEMA DE CONTROLE DE ESTOQUE
+----------------------------------------
+[1] Cadastrar produto
+[2] Listar produtos
+[3] Atualizar estoque
+[4] Buscar produto
+[5] Resumo do estoque
+[6] Sair
 
-Uso de tuplas para categorizações fixas
+1️⃣ Cadastrar produto
 
-Construção de tabelas de exibição no terminal
+O sistema solicitará:
 
-Boas práticas de entrada e validação de dados
+Nome
 
-Simulação de processos reais de controle de estoque
+Categoria (selecionada por número)
 
-🤝 Contribuições
+Preço
 
-Fique à vontade para sugerir melhorias, abrir issues ou enviar pull requests.
+Quantidade
+
+O código do produto é gerado automaticamente.
+
+2️⃣ Listar produtos
+
+Exibe uma tabela contendo todos os itens:
+
+CÓD   NOME                 CAT          QTD   PREÇO
+1     Cabo HDMI            Vídeo        12    R$ 49.90
+2     Microfone Dinâmico   Áudio        05    R$ 199.00
+
+3️⃣ Atualizar estoque
+
+Permite realizar:
+
+Entrada → adiciona quantidade
+
+Saída → remove quantidade
+
+O sistema impede saídas maiores que o estoque atual.
+
+4️⃣ Buscar produto
+
+Duas opções:
+
+Buscar por código
+
+Buscar por nome (aceita trechos parciais)
+
+Exemplo:
+
+Digite parte do nome: micro
+Resultados:
+2   Microfone Dinâmico   Áudio   5   R$ 199.00
+
+5️⃣ Resumo do estoque
+
+Gera um relatório com informações gerais:
+
+Quantidade total: 47 itens
+Valor total estimado: R$ 3.274,70
+
+📁 Estrutura
+controle-estoque/
+│
+├── estoque.py        # Código principal da aplicação
+└── README.md         # Documentação
+
 
 🧑‍💻 Autor
 
