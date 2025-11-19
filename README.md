@@ -40,30 +40,6 @@ Laços de repetição e loops aninhados
 
 Validação de entrada do usuário
 
-📁 Estrutura do Projeto
-controle-estoque/
-│
-├── estoque.py        # Código principal do sistema
-└── README.md         # Documentação do projeto
-
-▶️ Como executar
-
-Certifique-se de ter o Python 3 instalado.
-
-Baixe ou clone este repositório:
-
-git clone https://github.com/PedroCaiado/controle-estoque
-
-
-Acesse a pasta do projeto:
-
-cd controle-estoque
-
-
-Execute o programa:
-
-python estoque.py
-
 🧠 O que foi aprendido neste projeto
 
 Durante o desenvolvimento deste sistema foram praticados:
