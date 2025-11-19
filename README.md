@@ -1,50 +1,92 @@
 # controle-estoque
 📦 Sistema de Controle de Estoque em Python
 
-Este projeto foi desenvolvido como parte dos estudos do Curso em Vídeo – Python Mundo 2, com foco em treinar:
-
-✔️ Listas
-✔️ Tuplas
-✔️ Dicionários
-✔️ Loops aninhados
-✔️ Entrada e validação de dados
-✔️ Lógica de programação
-
-O objetivo é criar um sistema simples, funcional e executado no terminal para manipular um estoque de produtos.
+Este projeto foi desenvolvido como parte dos estudos do Curso em Vídeo – Python (Mundo 2), com foco no domínio de estruturas de dados e lógica de programação.
+O objetivo do sistema é permitir o gerenciamento simples de um estoque diretamente pelo terminal.
 
 🚀 Funcionalidades
 
 Cadastrar produtos
 
-Listar produtos em formato de tabela
+Listar produtos em formato tabular
 
 Atualizar estoque (entrada ou saída)
 
 Buscar produtos por nome ou código
 
-Gerar resumo do estoque (quantidade total e valor total)
+Exibir resumo do estoque, incluindo:
 
-Categorias pré-definidas usando tuplas
+Quantidade total de itens
+
+Valor total estimado
+
+Categorias pré-definidas utilizando tuplas
 
 Armazenamento interno com listas de dicionários
 
-🧠 Aprendizados
+🛠️ Tecnologias utilizadas
 
-Durante o desenvolvimento deste projeto, foram praticados:
+Python 3
 
-Criação de sistemas interativos com menus e loops
+Estruturas de dados:
 
-Manipulação de dados usando listas de dicionários
+Listas
 
-Estruturação clara de código
+Tuplas
 
-Uso de tuplas como categorias fixas
+Dicionários
+
+Laços de repetição e loops aninhados
 
 Validação de entrada do usuário
 
-Simulação realista de um sistema de estoque
+📁 Estrutura do Projeto
+controle-estoque/
+│
+├── estoque.py        # Código principal do sistema
+└── README.md         # Documentação do projeto
+
+▶️ Como executar
+
+Certifique-se de ter o Python 3 instalado.
+
+Baixe ou clone este repositório:
+
+git clone https://github.com/PedroCaiado/controle-estoque
+
+
+Acesse a pasta do projeto:
+
+cd controle-estoque
+
+
+Execute o programa:
+
+python estoque.py
+
+🧠 O que foi aprendido neste projeto
+
+Durante o desenvolvimento deste sistema foram praticados:
+
+Estruturação de sistemas interativos com menus e loops contínuos
+
+Manipulação de dados usando listas com dicionários
+
+Organização lógica do código
+
+Uso de tuplas para categorizações fixas
+
+Construção de tabelas de exibição no terminal
+
+Boas práticas de entrada e validação de dados
+
+Simulação de processos reais de controle de estoque
+
+🤝 Contribuições
+
+Fique à vontade para sugerir melhorias, abrir issues ou enviar pull requests.
 
 🧑‍💻 Autor
 
 Pedro Caiado
-https://www.linkedin.com/in/pedro-caiado
+💼 https://www.linkedin.com/in/pedro-caiado
